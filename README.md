@@ -2,11 +2,11 @@
 
 ## Identitas
 - Nama  : (Ega Yuniar Fajriyah)
-- NPM   : (23371020128)
+- NPM   : (2371020128)
 - Kelas : (7E)
 
 ## Tautan
-- Repositori GitHub : (https://github.com/egayuniarfajriyah-hub)
+- Repositori GitHub : (https://github.com/egayuniarfajriyah-hub/manajemen-tugas)
 - Video Tutorial    : (https://drive.google.com/drive/folders/1WLde5Fm5MkP3WVEX6NP7-62K0AaxJx28?usp=drive_link)
 
 ## Deskripsi
