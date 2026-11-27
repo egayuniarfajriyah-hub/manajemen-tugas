@@ -1,13 +1,13 @@
 # API Manajemen Tugas Mahasiswa
 
 ## Identitas
-- Nama  : (isi nama)
-- NIM   : (isi NIM)
-- Kelas : (isi kelas)
+- Nama  : (Ega Yuniar Fajriyah)
+- NPM   : (23371020128)
+- Kelas : (7E)
 
 ## Tautan
-- Repositori GitHub : (isi link)
-- Video Tutorial    : (isi link Google Drive, akses "Anyone with the link")
+- Repositori GitHub : (https://github.com/egayuniarfajriyah-hub)
+- Video Tutorial    : (https://drive.google.com/drive/folders/1WLde5Fm5MkP3WVEX6NP7-62K0AaxJx28?usp=drive_link)
 
 ## Deskripsi
 Backend REST API untuk mencatat tugas kuliah/pribadi. Dibuat dengan Python + FastAPI, data dipertukarkan dalam JSON.
