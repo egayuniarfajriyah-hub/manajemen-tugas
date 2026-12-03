@@ -7,7 +7,7 @@
 
 ## Tautan
 - Repositori GitHub : (https://github.com/egayuniarfajriyah-hub/manajemen-tugas)
-- Video Tutorial    : (https://drive.google.com/drive/folders/1WLde5Fm5MkP3WVEX6NP7-62K0AaxJx28?usp=drive_link)
+- Video Tutorial    : (https://drive.google.com/file/d/1Yn2tk9AYxtPq5NqgHQmLmoMp2iGmDUVB/view?usp=sharing)
 
 ## Deskripsi
 Backend REST API untuk mencatat tugas kuliah/pribadi. Dibuat dengan Python + FastAPI, data dipertukarkan dalam JSON.
